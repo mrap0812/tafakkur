@@ -1,0 +1,9 @@
+Tafakkur
+(c) 2026 Muhammad Ramadhan Adi Putra. Semua hak dilindungi.
+
+Rancangan, tampilan, kode, latar, dan susunan isi aplikasi ini tidak boleh disalin, diubah, dibongkar, atau disebarkan ulang tanpa izin tertulis.
+Repositori ini terbuka hanya supaya aplikasinya bisa dibuka, dan bukan pemberian lisensi.
+
+Teks Al-Qur'an, terjemahan, kitab tafsir, murottal, rekaman suara huruf, fon, dan model suara adalah milik pemiliknya masing-masing.
+
+All rights reserved. This repository is public only so that the app can be served. No license is granted.

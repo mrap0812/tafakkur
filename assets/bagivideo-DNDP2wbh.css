@@ -1,0 +1,1 @@
+.bagiMedia{gap:12px;padding-top:4px;display:grid}.bagiMedia .cakup,.bagiMedia .pilih{margin:0}.majuBagi{grid-template-columns:auto 1fr;align-items:center;gap:16px;display:grid}.majuBagi[hidden]{display:none}.majuBagi canvas{background:var(--malam);border-radius:12px;width:auto;height:128px}.majuBagi b{font-variant-numeric:tabular-nums;margin-bottom:9px;display:block}
