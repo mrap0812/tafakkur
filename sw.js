@@ -1,5 +1,5 @@
 // Versi web (iPhone lewat Safari > Tambah ke Layar Utama): berkas aplikasi disimpan setelah pertama dibuka supaya jalan tanpa internet.
-const V = 'tafakkur-4.61.2-myavsm7k';
+const V = 'tafakkur-4.62.0-myceus0n';
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(['./', 'manifest.webmanifest'])).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V && /^(tafakkur|tadabbur)-/.test(x)).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 // Pengingat: server hanya membangunkan pada jamnya. Kalimatnya diambil dari perangkat ini sendiri.
